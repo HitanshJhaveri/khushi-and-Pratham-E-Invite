@@ -1350,7 +1350,7 @@
       position: absolute;
       left: 0;
       right: 0;
-      bottom: 5.2%;
+      bottom: 10.2%;
       z-index: 6;
       display: flex;
       justify-content: center;
@@ -1384,7 +1384,7 @@
     .rsvp-note-heading {
       font-family: var(--font-sans);
       font-weight: 700;
-      font-size: clamp(8.4px, calc(var(--frame-w) * 0.0225), 9.8px);
+      font-size: clamp(10.4px, calc(var(--frame-w) * 0.0225 + 2px), 11.8px);
       letter-spacing: 0.22em;
       padding-left: 0.22em;
       text-transform: uppercase;
@@ -1405,7 +1405,7 @@
       font-weight: 700;
       font-variant-numeric: lining-nums;
       font-feature-settings: "lnum" 1;
-      font-size: clamp(12px, calc(var(--frame-w) * 0.032), 13.8px);
+      font-size: clamp(14px, calc(var(--frame-w) * 0.032 + 2px), 15.8px);
       letter-spacing: 0.02em;
       color: var(--ink-forest);
       line-height: 1.38;
